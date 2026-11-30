@@ -132,7 +132,6 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      style={{ backgroundColor: "#0a0a0f" }}
       className={`${display.variable} ${mono.variable} ${body.variable}`}
     >
       <body className="min-h-dvh font-body antialiased">
