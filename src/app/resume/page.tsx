@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 // rendered page images, so it reads perfectly on every device (mobile inline-pdf
 // is unreliable). the real pdf is one tap away, named so shares show the right file.
-const PAGES = ["/assets/resume-1.webp"];
+const PAGES = ["/assets/resume-2026-12.webp"];
 
 export default function ResumePage() {
   return (
@@ -60,8 +60,8 @@ export default function ResumePage() {
               <Image
                 src={src}
                 alt={`Muhammad Ahmad Aslam résumé, page ${i + 1}`}
-                width={1428}
-                height={1848}
+                width={1545}
+                height={2000}
                 sizes="(max-width: 880px) 100vw, 840px"
                 className="w-full"
                 priority={i === 0}

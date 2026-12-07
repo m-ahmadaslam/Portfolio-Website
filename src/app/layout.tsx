@@ -132,6 +132,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${display.variable} ${mono.variable} ${body.variable}`}
     >
       <body className="min-h-dvh font-body antialiased">
